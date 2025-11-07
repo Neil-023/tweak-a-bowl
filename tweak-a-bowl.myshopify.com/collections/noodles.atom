@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xml:lang="en" xmlns="http://www.w3.org/2005/Atom" xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:s="http://jadedpixel.com/-/spec/shopify">
+  <id>https://tweak-a-bowl.myshopify.com/collections/all.atom</id>
+  <link rel="alternate" type="text/html" href="https://tweak-a-bowl.myshopify.com/collections/all"/>
+  <link rel="self" type="application/atom+xml" href="https://tweak-a-bowl.myshopify.com/collections/noodles.atom"/>
+  <title>tweak-a-bowl</title>
+  <updated>2025-08-28T03:46:26-04:00</updated>
+  <author>
+    <name>tweak-a-bowl</name>
+  </author>
+  <entry>
+    <id>https://tweak-a-bowl.myshopify.com/products/9004169953515</id>
+    <published>2025-08-28T03:46:26-04:00</published>
+    <updated>2025-08-28T03:46:26-04:00</updated>
+    <link rel="alternate" type="text/html" href="https://tweak-a-bowl.myshopify.com/products/wheat-noodles"/>
+    <title>Wheat Noodles</title>
+    <s:type></s:type>
+    <s:vendor>tweak-a-bowl</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0777/9044/5803/files/WheatNoodles.png?v=1756374093"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>tweak-a-bowl<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            50.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><span data-contrast="auto" lang="EN-US" class="TextRun SCXW247465256 BCX8"><span class="NormalTextRun SCXW247465256 BCX8">Simple and versatile noodles made from wheat flour, a classic choice that goes well with any flavor profile.</span></span><span class="EOP SCXW247465256 BCX8" data-ccp-props="{}"> </span></p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:variant>
+      <id>https://tweak-a-bowl.myshopify.com/products/9004169953515</id>
+      <title>Default Title</title>
+      <s:price currency="PHP">50.00</s:price>
+      <s:sku>NDL-WHT-50</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://tweak-a-bowl.myshopify.com/products/9004161138923</id>
+    <published>2025-08-28T03:42:48-04:00</published>
+    <updated>2025-08-28T03:42:48-04:00</updated>
+    <link rel="alternate" type="text/html" href="https://tweak-a-bowl.myshopify.com/products/egg-noodles"/>
+    <title>Egg Noodles</title>
+    <s:type></s:type>
+    <s:vendor>tweak-a-bowl</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0777/9044/5803/files/EggNoodle.png?v=1756373753"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>tweak-a-bowl<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            55.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><span data-contrast="auto" lang="EN-US" class="TextRun SCXW157663227 BCX8"><span class="NormalTextRun SCXW157663227 BCX8">Golden yellow noodles </span><span class="NormalTextRun ContextualSpellingAndGrammarErrorV2Themed SCXW157663227 BCX8">made</span><span class="NormalTextRun SCXW157663227 BCX8"> with egg, giving a rich, smooth taste that </span><span class="NormalTextRun SCXW157663227 BCX8">pairs</span><span class="NormalTextRun SCXW157663227 BCX8"> well with light or savory sauces.</span></span><span class="EOP SCXW157663227 BCX8" data-ccp-props="{}"> </span></p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:variant>
+      <id>https://tweak-a-bowl.myshopify.com/products/9004161138923</id>
+      <title>Default Title</title>
+      <s:price currency="PHP">55.00</s:price>
+      <s:sku>NDL-EGG-55</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://tweak-a-bowl.myshopify.com/products/9004125126891</id>
+    <published>2025-08-28T03:27:05-04:00</published>
+    <updated>2025-08-28T03:27:05-04:00</updated>
+    <link rel="alternate" type="text/html" href="https://tweak-a-bowl.myshopify.com/products/desserts-1"/>
+    <title>Classic Ramen</title>
+    <s:type>Avis-add-charge</s:type>
+    <s:vendor>tweak-a-bowl</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0777/9044/5803/files/Ramen_bab55650-5c82-454a-be42-da71158cb8d3.png?v=1756373886"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>tweak-a-bowl<br>
+        <strong>Type: </strong>Avis-add-charge<br>
+        <strong>Price: </strong>
+            60.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><span data-contrast="auto" lang="EN-US" class="TextRun SCXW101045241 BCX8"><span class="NormalTextRun SCXW101045241 BCX8">Springy Japanese-style noodles with a chewy texture, perfect for hearty broths and rich toppings.</span></span><span class="EOP SCXW101045241 BCX8" data-ccp-props="{}"> </span></p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:variant>
+      <id>https://tweak-a-bowl.myshopify.com/products/9004125126891</id>
+      <title>Default Title</title>
+      <s:price currency="PHP">60.00</s:price>
+      <s:sku>NDL-RMN-60</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+</feed>

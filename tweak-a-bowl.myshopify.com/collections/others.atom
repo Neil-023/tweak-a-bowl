@@ -1,0 +1,380 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xml:lang="en" xmlns="http://www.w3.org/2005/Atom" xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:s="http://jadedpixel.com/-/spec/shopify">
+  <id>https://tweak-a-bowl.myshopify.com/collections/all.atom</id>
+  <link rel="alternate" type="text/html" href="https://tweak-a-bowl.myshopify.com/collections/all"/>
+  <link rel="self" type="application/atom+xml" href="https://tweak-a-bowl.myshopify.com/collections/others.atom"/>
+  <title>tweak-a-bowl</title>
+  <updated>2025-10-24T14:15:46-04:00</updated>
+  <author>
+    <name>tweak-a-bowl</name>
+  </author>
+  <entry>
+    <id>https://tweak-a-bowl.myshopify.com/products/9125637292267</id>
+    <published>2025-10-24T14:15:46-04:00</published>
+    <updated>2025-10-24T14:15:46-04:00</updated>
+    <link rel="alternate" type="text/html" href="https://tweak-a-bowl.myshopify.com/products/vifon-pho-vietnamese-rice-noodles"/>
+    <title>Vifon Pho (Vietnamese Rice Noodles)</title>
+    <s:type></s:type>
+    <s:vendor>tweak-a-bowl</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0777/9044/5803/files/VifonPho.png?v=1761329740"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>tweak-a-bowl<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            55.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>Authentic Vietnamese pho noodles! 🍲</p>
+<p><strong>INCLUDES:</strong><br>Vifon Pho (Vietnamese Rice Noodles)</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:variant>
+      <id>https://tweak-a-bowl.myshopify.com/products/9125637292267</id>
+      <title>Default Title</title>
+      <s:price currency="PHP">55.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://tweak-a-bowl.myshopify.com/products/9125637226731</id>
+    <published>2025-10-24T14:14:51-04:00</published>
+    <updated>2025-10-24T14:14:51-04:00</updated>
+    <link rel="alternate" type="text/html" href="https://tweak-a-bowl.myshopify.com/products/nissin-raoh-shoyu"/>
+    <title>Nissin Raoh (Shoyu)</title>
+    <s:type></s:type>
+    <s:vendor>tweak-a-bowl</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0777/9044/5803/files/NissinRaoh.png?v=1761329684"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>tweak-a-bowl<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            95.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>Japanese soy sauce ramen! 🇯🇵</p>
+<p><strong>INCLUDES:</strong><br>Nissin Raoh (Shoyu)</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:variant>
+      <id>https://tweak-a-bowl.myshopify.com/products/9125637226731</id>
+      <title>Default Title</title>
+      <s:price currency="PHP">95.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://tweak-a-bowl.myshopify.com/products/9125636931819</id>
+    <published>2025-10-24T14:13:37-04:00</published>
+    <updated>2025-10-24T14:13:37-04:00</updated>
+    <link rel="alternate" type="text/html" href="https://tweak-a-bowl.myshopify.com/products/maruchan-instant-ramen-chicken"/>
+    <title>Maruchan Instant Ramen (Chicken)</title>
+    <s:type></s:type>
+    <s:vendor>tweak-a-bowl</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0777/9044/5803/files/MaruchanInstantRamen.png?v=1761329839"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>tweak-a-bowl<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            35.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>Classic chicken flavor ramen! 🍗</p>
+<p><strong>INCLUDES:</strong><br>Maruchan Instant Ramen (Chicken)</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:variant>
+      <id>https://tweak-a-bowl.myshopify.com/products/9125636931819</id>
+      <title>Default Title</title>
+      <s:price currency="PHP">35.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://tweak-a-bowl.myshopify.com/products/9125636866283</id>
+    <published>2025-10-24T14:12:42-04:00</published>
+    <updated>2025-10-24T14:12:42-04:00</updated>
+    <link rel="alternate" type="text/html" href="https://tweak-a-bowl.myshopify.com/products/indomie-mi-goreng-original"/>
+    <title>Indomie Mi Goreng (Original)</title>
+    <s:type></s:type>
+    <s:vendor>tweak-a-bowl</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0777/9044/5803/files/indomie.png?v=1761329492"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>tweak-a-bowl<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            45.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>Indonesia's favorite fried noodles! 🍜</p>
+<p><strong>INCLUDES:</strong><br>Indomie Mi Goreng (Original)</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:variant>
+      <id>https://tweak-a-bowl.myshopify.com/products/9125636866283</id>
+      <title>Default Title</title>
+      <s:price currency="PHP">45.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://tweak-a-bowl.myshopify.com/products/9125636309227</id>
+    <published>2025-10-24T14:09:43-04:00</published>
+    <updated>2025-10-24T14:09:43-04:00</updated>
+    <link rel="alternate" type="text/html" href="https://tweak-a-bowl.myshopify.com/products/samyang-buldak-hot-chicken-ramen-original"/>
+    <title>Samyang Buldak Hot Chicken Ramen (Original)</title>
+    <s:type></s:type>
+    <s:vendor>tweak-a-bowl</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0777/9044/5803/files/buldak.png?v=1761329399"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>tweak-a-bowl<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            85.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>Extremely spicy Korean fire noodles! 🔥</p>
+<p><strong>INCLUDES:</strong><br>Samyang Buldak Hot Chicken Ramen (Original)</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:variant>
+      <id>https://tweak-a-bowl.myshopify.com/products/9125636309227</id>
+      <title>Default Title</title>
+      <s:price currency="PHP">85.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://tweak-a-bowl.myshopify.com/products/9125634736363</id>
+    <published>2025-10-24T14:01:06-04:00</published>
+    <updated>2025-10-24T14:01:06-04:00</updated>
+    <link rel="alternate" type="text/html" href="https://tweak-a-bowl.myshopify.com/products/leche-flan"/>
+    <title>Leche Flan</title>
+    <s:type></s:type>
+    <s:vendor>tweak-a-bowl</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0777/9044/5803/files/leche.png?v=1761328896"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>tweak-a-bowl<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            0.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>Creamy custard topped with caramel.</p>
+<p><strong>INGREDIENTS:</strong><br>Lemon juice, water, sugar.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:variant>
+      <id>https://tweak-a-bowl.myshopify.com/products/9125634736363</id>
+      <title>Default Title</title>
+      <s:price currency="PHP">0.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://tweak-a-bowl.myshopify.com/products/9125634441451</id>
+    <published>2025-10-24T13:59:10-04:00</published>
+    <updated>2025-10-24T13:59:10-04:00</updated>
+    <link rel="alternate" type="text/html" href="https://tweak-a-bowl.myshopify.com/products/japanese-mochi-ice-cream"/>
+    <title>Japanese Mochi Ice Cream</title>
+    <s:type></s:type>
+    <s:vendor>tweak-a-bowl</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0777/9044/5803/files/mochi.png?v=1761328801"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>tweak-a-bowl<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            70.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>Chewy rice cake with creamy ice cream center.</p>
+<p><strong>INGREDIENTS:</strong><br>Glutinous rice flour, sugar, ice cream.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:variant>
+      <id>https://tweak-a-bowl.myshopify.com/products/9125634441451</id>
+      <title>Default Title</title>
+      <s:price currency="PHP">70.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://tweak-a-bowl.myshopify.com/products/9125633163499</id>
+    <published>2025-10-24T13:52:15-04:00</published>
+    <updated>2025-10-24T13:52:15-04:00</updated>
+    <link rel="alternate" type="text/html" href="https://tweak-a-bowl.myshopify.com/products/gyoza"/>
+    <title>Gyoza</title>
+    <s:type></s:type>
+    <s:vendor>tweak-a-bowl</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0777/9044/5803/files/gyoza.png?v=1761328351"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>tweak-a-bowl<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            95.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>Pan-fried dumplings filled with pork &amp; veg.</p>
+<p><strong>INGREDIENTS:</strong><br>Pork, cabbage, garlic, ginger, wrapper.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:variant>
+      <id>https://tweak-a-bowl.myshopify.com/products/9125633163499</id>
+      <title>Default Title</title>
+      <s:price currency="PHP">95.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://tweak-a-bowl.myshopify.com/products/9125632442603</id>
+    <published>2025-10-24T13:49:24-04:00</published>
+    <updated>2025-10-24T13:49:24-04:00</updated>
+    <link rel="alternate" type="text/html" href="https://tweak-a-bowl.myshopify.com/products/lemonade"/>
+    <title>Lemonade</title>
+    <s:type></s:type>
+    <s:vendor>tweak-a-bowl</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0777/9044/5803/files/lemonade.png?v=1761328183"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>tweak-a-bowl<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            50.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>Zesty and fresh citrus drink.</p>
+<p><strong>INGREDIENTS:</strong><br>Lemon juice, water, sugar.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:variant>
+      <id>https://tweak-a-bowl.myshopify.com/products/9125632442603</id>
+      <title>Default Title</title>
+      <s:price currency="PHP">50.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://tweak-a-bowl.myshopify.com/products/9125631951083</id>
+    <published>2025-10-24T13:45:28-04:00</published>
+    <updated>2025-10-24T13:45:28-04:00</updated>
+    <link rel="alternate" type="text/html" href="https://tweak-a-bowl.myshopify.com/products/iced-tea"/>
+    <title>Iced Tea</title>
+    <s:type></s:type>
+    <s:vendor>tweak-a-bowl</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0777/9044/5803/files/icetea.png?v=1761328074"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>tweak-a-bowl<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            40.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><span>Refreshing sweet tea<br><br><strong>INGREDIENTS:</strong><br>Black tea, lemon, sugar.</span><br></p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:variant>
+      <id>https://tweak-a-bowl.myshopify.com/products/9125631951083</id>
+      <title>Default Title</title>
+      <s:price currency="PHP">40.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+</feed>

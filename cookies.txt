@@ -1,0 +1,11 @@
+# HTTrack Website Copier Cookie File
+# This file format is compatible with Netscape cookies
+tweak-a-bowl.myshopify.com	TRUE	/	FALSE	1999999999	_shopify_analytics	:AZolbFpoAAEAlDZD4aMnnSacc5HeYutSapTXtPtxUOikAEKdDXEKbVRs5aCFjw:
+tweak-a-bowl.myshopify.com	TRUE	/	FALSE	1999999999	_shopify_essential	:AZolZzB5AAEAggNRsZJpjgjzlZkQkLhQ-4VKkJzuwN9d0qE_RK3Fz85kodiK4MTqpbmTEgwKFQ0cGe0KB6JTcibvK9hZZQTjeZLdWMlI5IJDDvM5cv6GiAJ22cASWpyTXEWTK7ACt3fn6rdBLk1dCkSwumB7Ta15sJzOvUykQ7qpveyj7JCcpBMTof-36Tr8slgCeVf-2oyNUNIUw-nChv9Mh53XIpgIG0nOGkS9MOCsPNHURhC_en6woFnBUEzSLSaqI-yW2C-1ZkislF4bAUXN6jTAM_YpNnCgnytZmFobFi9jDAf77Bc4NooYF-1m7k51iAQo7KICaqF-kCGsN_gkhJEUFFmu_HeREsuBfW_9TVH71RbFD3_zbBZ0iyb20DtcIQIOXiJOSueIgp4aRwtY2EAj68nSZFtZHu6FlTK-9thv-dYBKrflECkDTf83iYuVOtg5x37kEVgx8J05LTKR5b9XteY89wDPhMBTozOoV7-8FJ0rnnuzOhkAjXiQkcQiv494jYAWmHZinokV547m:
+tweak-a-bowl.myshopify.com	TRUE	/	FALSE	1999999999	Priority	High
+tweak-a-bowl.myshopify.com	TRUE	/	FALSE	1999999999	localization	PH
+tweak-a-bowl.myshopify.com	TRUE	/	FALSE	1999999999	cart_currency	PHP
+tweak-a-bowl.myshopify.com	TRUE	/	FALSE	1999999999	_shopify_y	f575f331-88be-42f6-a1f8-4002757ffd9c
+tweak-a-bowl.myshopify.com	TRUE	/	FALSE	1999999999	_shopify_s	74edad6e-a297-4893-959e-3753441edcb4
+tweak-a-bowl.myshopify.com	TRUE	/	FALSE	1999999999	SameSite	Lax
+

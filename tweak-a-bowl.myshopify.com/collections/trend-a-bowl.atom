@@ -1,0 +1,202 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xml:lang="en" xmlns="http://www.w3.org/2005/Atom" xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:s="http://jadedpixel.com/-/spec/shopify">
+  <id>https://tweak-a-bowl.myshopify.com/collections/all.atom</id>
+  <link rel="alternate" type="text/html" href="https://tweak-a-bowl.myshopify.com/collections/all"/>
+  <link rel="self" type="application/atom+xml" href="https://tweak-a-bowl.myshopify.com/collections/trend-a-bowl.atom"/>
+  <title>tweak-a-bowl</title>
+  <updated>2025-10-24T12:25:09-04:00</updated>
+  <author>
+    <name>tweak-a-bowl</name>
+  </author>
+  <entry>
+    <id>https://tweak-a-bowl.myshopify.com/products/9125612126443</id>
+    <published>2025-10-24T12:25:09-04:00</published>
+    <updated>2025-10-24T12:25:09-04:00</updated>
+    <link rel="alternate" type="text/html" href="https://tweak-a-bowl.myshopify.com/products/mukbang-party-pack"/>
+    <title>Mukbang Party Pack</title>
+    <s:type></s:type>
+    <s:vendor>tweak-a-bowl</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0777/9044/5803/files/igandfb-1_13.png?v=1761340632"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>tweak-a-bowl<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            1199.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><meta charset="utf-8"><span></span><span></span><span>For group mukbangs &amp; food challenges! Share the trend! 👥🎉<br><br></span></p>
+<p><strong>INCLUDES:</strong></p>
+<p><strong>✓ Classic Chicken</strong><br><strong>✓ Korean Jjajang</strong><br><strong>✓ Creamy Carbonara</strong><br><strong>✓ Veggie Delight</strong><br><strong>✓ Tokyo Tonkotsu</strong><br><strong>✓ Beef Flavor</strong></p>
+<p><span></span><br></p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:variant>
+      <id>https://tweak-a-bowl.myshopify.com/products/9125612126443</id>
+      <title>Default Title</title>
+      <s:price currency="PHP">1199.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://tweak-a-bowl.myshopify.com/products/9125611667691</id>
+    <published>2025-10-24T12:23:31-04:00</published>
+    <updated>2025-10-24T12:23:31-04:00</updated>
+    <link rel="alternate" type="text/html" href="https://tweak-a-bowl.myshopify.com/products/creamy-asmr"/>
+    <title>Creamy ASMR</title>
+    <s:type></s:type>
+    <s:vendor>tweak-a-bowl</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0777/9044/5803/files/igandfb-1_8.png?v=1761338636"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>tweak-a-bowl<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            849.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><meta charset="utf-8"><span></span><span></span><span>Viral creamy pasta mukbang! Perfect for ASMR eating videos 🎥🧀<br><br></span></p>
+<p><strong>INCLUDES:</strong></p>
+<p><strong>✓ Creamy Carbonara</strong><br><strong>✓ Alfredo Supreme</strong><br><strong>✓ Truffle Cream</strong></p>
+<p><span><br></span></p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:variant>
+      <id>https://tweak-a-bowl.myshopify.com/products/9125611667691</id>
+      <title>Default Title</title>
+      <s:price currency="PHP">849.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://tweak-a-bowl.myshopify.com/products/9125610389739</id>
+    <published>2025-10-24T12:18:24-04:00</published>
+    <updated>2025-10-24T12:18:24-04:00</updated>
+    <link rel="alternate" type="text/html" href="https://tweak-a-bowl.myshopify.com/products/k-drama-binge"/>
+    <title>K-Drama Binge</title>
+    <s:type></s:type>
+    <s:vendor>tweak-a-bowl</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0777/9044/5803/files/ig_and_fb_-_1_10.png?v=1761339010"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>tweak-a-bowl<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            899.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><meta charset="utf-8"><span></span><span></span><span>Trending Asian flavors seen in K-dramas &amp; mukbangs! 🇰🇷🎬<br><br></span></p>
+<p><strong>INCLUDES:</strong></p>
+<p><strong>✓ Korean Jjajang</strong><br><strong>✓ Tokyo Tonkotsu</strong><br><strong>✓ Tom Yum Spicy</strong></p>
+<p><span><br></span></p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:variant>
+      <id>https://tweak-a-bowl.myshopify.com/products/9125610389739</id>
+      <title>Default Title</title>
+      <s:price currency="PHP">899.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://tweak-a-bowl.myshopify.com/products/9125606588651</id>
+    <published>2025-10-24T12:04:17-04:00</published>
+    <updated>2025-10-24T12:04:17-04:00</updated>
+    <link rel="alternate" type="text/html" href="https://tweak-a-bowl.myshopify.com/products/comfort-food"/>
+    <title>Comfort Food</title>
+    <s:type></s:type>
+    <s:vendor>tweak-a-bowl</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0777/9044/5803/files/igandfb-1_5.png?v=1761337462"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>tweak-a-bowl<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            599.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><meta charset="utf-8"><span></span><span></span><span>Classic favorites trending on TikTok! Perfect for cozy mukbangs 🍜<br><br><strong>INCLUDES:<br>Classic Chicken<br>Beef Flavor<br>Shrimp Delight</strong></span><br></p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:variant>
+      <id>https://tweak-a-bowl.myshopify.com/products/9125606588651</id>
+      <title>Default Title</title>
+      <s:price currency="PHP">599.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://tweak-a-bowl.myshopify.com/products/9125604655339</id>
+    <published>2025-10-24T11:52:55-04:00</published>
+    <updated>2025-10-24T11:52:55-04:00</updated>
+    <link rel="alternate" type="text/html" href="https://tweak-a-bowl.myshopify.com/products/the-fire-challenge"/>
+    <title>The Fire Challenge</title>
+    <s:type></s:type>
+    <s:vendor>tweak-a-bowl</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0777/9044/5803/files/igandfb-1_11_b11ee90e-44f9-4a64-ade6-60d9fc4aeec1.png?v=1761340044"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>tweak-a-bowl<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            649.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><meta charset="utf-8"><span></span><span></span><span>Viral spicy mukbang combo! Can you handle the heat? 🌶️🔥</span></p>
+<p><strong>INCLUDES:<br><meta charset="utf-8">
+<span></span><span></span><span><meta charset="utf-8">Samyang Spicy Fire<br><meta charset="utf-8">Tom Yum Spicy<br><meta charset="utf-8">Korean Kimchi</span><br></strong></p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:variant>
+      <id>https://tweak-a-bowl.myshopify.com/products/9125604655339</id>
+      <title>Default Title</title>
+      <s:price currency="PHP">649.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+</feed>

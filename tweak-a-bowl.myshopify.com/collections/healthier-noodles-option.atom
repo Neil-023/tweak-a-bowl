@@ -1,0 +1,191 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xml:lang="en" xmlns="http://www.w3.org/2005/Atom" xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:s="http://jadedpixel.com/-/spec/shopify">
+  <id>https://tweak-a-bowl.myshopify.com/collections/all.atom</id>
+  <link rel="alternate" type="text/html" href="https://tweak-a-bowl.myshopify.com/collections/all"/>
+  <link rel="self" type="application/atom+xml" href="https://tweak-a-bowl.myshopify.com/collections/healthier-noodles-option.atom"/>
+  <title>tweak-a-bowl</title>
+  <updated>2025-08-28T03:56:28-04:00</updated>
+  <author>
+    <name>tweak-a-bowl</name>
+  </author>
+  <entry>
+    <id>https://tweak-a-bowl.myshopify.com/products/9004223004907</id>
+    <published>2025-08-28T03:56:28-04:00</published>
+    <updated>2025-08-28T03:56:28-04:00</updated>
+    <link rel="alternate" type="text/html" href="https://tweak-a-bowl.myshopify.com/products/carrot-vegetable-noodles"/>
+    <title>Carrot Vegetable Noodles</title>
+    <s:type></s:type>
+    <s:vendor>tweak-a-bowl</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0777/9044/5803/files/igandfb-1_1.png?v=1761332248"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>tweak-a-bowl<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            75.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><span data-contrast="auto" lang="EN-US" class="TextRun SCXW43091913 BCX8"><span class="NormalTextRun SCXW43091913 BCX8">Bright orange noodles made with </span><span class="NormalTextRun SCXW43091913 BCX8">carrot</span><span class="NormalTextRun SCXW43091913 BCX8">, bringing a mild sweetness and extra vitamins to your meal.</span></span><span class="EOP SCXW43091913 BCX8" data-ccp-props="{}"> </span></p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:variant>
+      <id>https://tweak-a-bowl.myshopify.com/products/9004223004907</id>
+      <title>Default Title</title>
+      <s:price currency="PHP">75.00</s:price>
+      <s:sku>NDL-CRT-75</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://tweak-a-bowl.myshopify.com/products/9004221694187</id>
+    <published>2025-08-28T03:55:54-04:00</published>
+    <updated>2025-08-28T03:55:54-04:00</updated>
+    <link rel="alternate" type="text/html" href="https://tweak-a-bowl.myshopify.com/products/spinach-vegetable-noodles"/>
+    <title>Spinach Vegetable Noodles</title>
+    <s:type></s:type>
+    <s:vendor>tweak-a-bowl</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0777/9044/5803/files/productimg_27.png?v=1761335043"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>tweak-a-bowl<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            75.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><span data-contrast="auto" lang="EN-US" class="TextRun SCXW160364483 BCX8"><span class="NormalTextRun SCXW160364483 BCX8">Green, nutrient-packed noodles infused with spinach, adding color and a subtle earthy flavor.</span></span><span class="EOP SCXW160364483 BCX8" data-ccp-props="{}"> </span></p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:variant>
+      <id>https://tweak-a-bowl.myshopify.com/products/9004221694187</id>
+      <title>Default Title</title>
+      <s:price currency="PHP">75.00</s:price>
+      <s:sku>NDL-SPN-75</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://tweak-a-bowl.myshopify.com/products/9004215992555</id>
+    <published>2025-08-28T03:54:53-04:00</published>
+    <updated>2025-08-28T03:54:53-04:00</updated>
+    <link rel="alternate" type="text/html" href="https://tweak-a-bowl.myshopify.com/products/quinoa-noodles"/>
+    <title>Quinoa Noodles</title>
+    <s:type></s:type>
+    <s:vendor>tweak-a-bowl</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0777/9044/5803/files/productimg_15.png?v=1761334181"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>tweak-a-bowl<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            80.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><span data-contrast="auto" lang="EN-US" class="TextRun SCXW121091129 BCX8"><span class="NormalTextRun SCXW121091129 BCX8">Protein-rich noodles </span><span class="NormalTextRun SCXW121091129 BCX8">made</span><span class="NormalTextRun SCXW121091129 BCX8"> with quinoa flour, giving a nutty taste and nutritional boost to your bowl.</span></span><span class="EOP SCXW121091129 BCX8" data-ccp-props="{}"> </span></p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:variant>
+      <id>https://tweak-a-bowl.myshopify.com/products/9004215992555</id>
+      <title>Default Title</title>
+      <s:price currency="PHP">80.00</s:price>
+      <s:sku>NDL-QNO-80</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://tweak-a-bowl.myshopify.com/products/9004211372267</id>
+    <published>2025-08-28T03:54:11-04:00</published>
+    <updated>2025-08-28T03:54:11-04:00</updated>
+    <link rel="alternate" type="text/html" href="https://tweak-a-bowl.myshopify.com/products/brown-rice-noodles"/>
+    <title>Brown Rice Noodles</title>
+    <s:type></s:type>
+    <s:vendor>tweak-a-bowl</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0777/9044/5803/files/brownrice.png?v=1761332182"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>tweak-a-bowl<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            70.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><span data-contrast="auto" lang="EN-US" class="TextRun SCXW84967930 BCX8"><span class="NormalTextRun SCXW84967930 BCX8">Gluten-free </span><span class="NormalTextRun SCXW84967930 BCX8">option</span><span class="NormalTextRun SCXW84967930 BCX8"> with a mild flavor and slightly chewy bite, ideal for those seeking a lighter noodle base.</span></span><span class="EOP SCXW84967930 BCX8" data-ccp-props="{}"> </span></p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:variant>
+      <id>https://tweak-a-bowl.myshopify.com/products/9004211372267</id>
+      <title>Default Title</title>
+      <s:price currency="PHP">70.00</s:price>
+      <s:sku>NDL-BRN-70</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://tweak-a-bowl.myshopify.com/products/9004205048043</id>
+    <published>2025-08-28T03:53:20-04:00</published>
+    <updated>2025-08-28T03:53:20-04:00</updated>
+    <link rel="alternate" type="text/html" href="https://tweak-a-bowl.myshopify.com/products/whole-wheat-noodles"/>
+    <title>Whole Wheat Noodles</title>
+    <s:type></s:type>
+    <s:vendor>tweak-a-bowl</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0777/9044/5803/files/wholewheat.avif?v=1761298969"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>tweak-a-bowl<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            65.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><span data-contrast="auto" lang="EN-US" class="TextRun SCXW92006989 BCX8"><span class="NormalTextRun SCXW92006989 BCX8">High-fiber noodles made from whole wheat flour, offering a nutty flavor and healthier alternative to refined pasta</span></span><span class="EOP SCXW92006989 BCX8" data-ccp-props="{}"> </span></p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:variant>
+      <id>https://tweak-a-bowl.myshopify.com/products/9004205048043</id>
+      <title>Default Title</title>
+      <s:price currency="PHP">65.00</s:price>
+      <s:sku>NDL-WWHT-65</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+</feed>

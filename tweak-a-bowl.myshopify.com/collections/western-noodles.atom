@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xml:lang="en" xmlns="http://www.w3.org/2005/Atom" xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:s="http://jadedpixel.com/-/spec/shopify">
+  <id>https://tweak-a-bowl.myshopify.com/collections/all.atom</id>
+  <link rel="alternate" type="text/html" href="https://tweak-a-bowl.myshopify.com/collections/all"/>
+  <link rel="self" type="application/atom+xml" href="https://tweak-a-bowl.myshopify.com/collections/western-noodles.atom"/>
+  <title>tweak-a-bowl</title>
+  <updated>2025-08-28T04:02:39-04:00</updated>
+  <author>
+    <name>tweak-a-bowl</name>
+  </author>
+  <entry>
+    <id>https://tweak-a-bowl.myshopify.com/products/9004243058923</id>
+    <published>2025-08-28T04:02:39-04:00</published>
+    <updated>2025-08-28T04:02:39-04:00</updated>
+    <link rel="alternate" type="text/html" href="https://tweak-a-bowl.myshopify.com/products/angels-hair"/>
+    <title>Angels Hair</title>
+    <s:type></s:type>
+    <s:vendor>tweak-a-bowl</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0777/9044/5803/files/AngelHair.png?v=1756374017"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>tweak-a-bowl<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            60.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><span data-contrast="auto" lang="EN-US" class="TextRun SCXW22520195 BCX8"><span class="NormalTextRun SCXW22520195 BCX8">Delicate, thin pasta that cooks quickly and absorbs flavors beautifully for light, flavorful bowls.</span></span><span class="EOP SCXW22520195 BCX8" data-ccp-props="{}"> </span></p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:variant>
+      <id>https://tweak-a-bowl.myshopify.com/products/9004243058923</id>
+      <title>Default Title</title>
+      <s:price currency="PHP">60.00</s:price>
+      <s:sku>NDL-ANH-60</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://tweak-a-bowl.myshopify.com/products/9004241944811</id>
+    <published>2025-08-28T04:02:11-04:00</published>
+    <updated>2025-08-28T04:02:11-04:00</updated>
+    <link rel="alternate" type="text/html" href="https://tweak-a-bowl.myshopify.com/products/fettuccini"/>
+    <title>Fettuccini</title>
+    <s:type></s:type>
+    <s:vendor>tweak-a-bowl</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0777/9044/5803/files/Fetu_620c0bef-dba0-4042-a55d-767011938bc1.png?v=1756375239"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>tweak-a-bowl<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            65.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><span data-contrast="auto" lang="EN-US" class="TextRun SCXW45384778 BCX8"><span class="NormalTextRun SCXW45384778 BCX8">Flat, ribbon-like pasta </span><span class="NormalTextRun SCXW45384778 BCX8">that’s</span><span class="NormalTextRun SCXW45384778 BCX8"> perfect for creamy sauces and rich toppings.</span></span><span class="EOP SCXW45384778 BCX8" data-ccp-props="{}"> </span></p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:variant>
+      <id>https://tweak-a-bowl.myshopify.com/products/9004241944811</id>
+      <title>Default Title</title>
+      <s:price currency="PHP">65.00</s:price>
+      <s:sku>NDL-FET-65</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://tweak-a-bowl.myshopify.com/products/9004240732395</id>
+    <published>2025-08-28T04:01:41-04:00</published>
+    <updated>2025-08-28T04:01:41-04:00</updated>
+    <link rel="alternate" type="text/html" href="https://tweak-a-bowl.myshopify.com/products/spaghetti"/>
+    <title>Spaghetti</title>
+    <s:type></s:type>
+    <s:vendor>tweak-a-bowl</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0777/9044/5803/files/spaghet.png?v=1756375292"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>tweak-a-bowl<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            50.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><span data-contrast="auto" lang="EN-US" class="TextRun SCXW31122241 BCX8"><span class="NormalTextRun SCXW31122241 BCX8">Classic Italian pasta, thin and cylindrical, pairs well with tomato-based or Asian fusion sauces.</span></span><span class="EOP SCXW31122241 BCX8" data-ccp-props="{}"> </span></p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:variant>
+      <id>https://tweak-a-bowl.myshopify.com/products/9004240732395</id>
+      <title>Default Title</title>
+      <s:price currency="PHP">50.00</s:price>
+      <s:sku>NDL-SPG-50</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+</feed>

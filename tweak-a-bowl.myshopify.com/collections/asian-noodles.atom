@@ -1,0 +1,191 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xml:lang="en" xmlns="http://www.w3.org/2005/Atom" xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:s="http://jadedpixel.com/-/spec/shopify">
+  <id>https://tweak-a-bowl.myshopify.com/collections/all.atom</id>
+  <link rel="alternate" type="text/html" href="https://tweak-a-bowl.myshopify.com/collections/all"/>
+  <link rel="self" type="application/atom+xml" href="https://tweak-a-bowl.myshopify.com/collections/asian-noodles.atom"/>
+  <title>tweak-a-bowl</title>
+  <updated>2025-08-28T03:59:42-04:00</updated>
+  <author>
+    <name>tweak-a-bowl</name>
+  </author>
+  <entry>
+    <id>https://tweak-a-bowl.myshopify.com/products/9004234932459</id>
+    <published>2025-08-28T03:59:42-04:00</published>
+    <updated>2025-08-28T03:59:42-04:00</updated>
+    <link rel="alternate" type="text/html" href="https://tweak-a-bowl.myshopify.com/products/laksa-noodles"/>
+    <title>Laksa Noodles</title>
+    <s:type></s:type>
+    <s:vendor>tweak-a-bowl</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0777/9044/5803/files/productimg_4_788ec6b7-e0dd-496e-bc8c-35af432df642.png?v=1761332961"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>tweak-a-bowl<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            70.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><span data-contrast="auto" lang="EN-US" class="TextRun SCXW120940652 BCX8"><span class="NormalTextRun SCXW120940652 BCX8">Medium-thick rice noodles ideal for spicy coconut-based soups and Southeast Asian flavors.</span></span><span class="EOP SCXW120940652 BCX8" data-ccp-props="{}"> </span></p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:variant>
+      <id>https://tweak-a-bowl.myshopify.com/products/9004234932459</id>
+      <title>Default Title</title>
+      <s:price currency="PHP">70.00</s:price>
+      <s:sku>NDL-LKS-70</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://tweak-a-bowl.myshopify.com/products/9004232343787</id>
+    <published>2025-08-28T03:59:04-04:00</published>
+    <updated>2025-08-28T03:59:04-04:00</updated>
+    <link rel="alternate" type="text/html" href="https://tweak-a-bowl.myshopify.com/products/rice-vermicelli"/>
+    <title>Rice Vermicelli</title>
+    <s:type></s:type>
+    <s:vendor>tweak-a-bowl</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0777/9044/5803/files/productimg_17.png?v=1761334289"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>tweak-a-bowl<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            55.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><span data-contrast="auto" lang="EN-US" class="TextRun SCXW160157507 BCX8"><span class="NormalTextRun SCXW160157507 BCX8">Thin rice noodles with a delicate texture, often used in light broths or fresh spring rolls.</span></span><span class="EOP SCXW160157507 BCX8" data-ccp-props="{}"> </span></p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:variant>
+      <id>https://tweak-a-bowl.myshopify.com/products/9004232343787</id>
+      <title>Default Title</title>
+      <s:price currency="PHP">55.00</s:price>
+      <s:sku>NDL-RVM-55</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://tweak-a-bowl.myshopify.com/products/9004230246635</id>
+    <published>2025-08-28T03:58:36-04:00</published>
+    <updated>2025-08-28T03:58:36-04:00</updated>
+    <link rel="alternate" type="text/html" href="https://tweak-a-bowl.myshopify.com/products/glass-noodles"/>
+    <title>Glass Noodles</title>
+    <s:type></s:type>
+    <s:vendor>tweak-a-bowl</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0777/9044/5803/files/glassnoodles.jpg?v=1761298565"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>tweak-a-bowl<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            60.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><span data-contrast="auto" lang="EN-US" class="TextRun SCXW61166764 BCX8"><span class="NormalTextRun SCXW61166764 BCX8">Clear and chewy noodles made from mung bean starch, great for soups and stir-fry dishes.</span></span><span class="EOP SCXW61166764 BCX8" data-ccp-props="{}"> </span></p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:variant>
+      <id>https://tweak-a-bowl.myshopify.com/products/9004230246635</id>
+      <title>Default Title</title>
+      <s:price currency="PHP">60.00</s:price>
+      <s:sku>NDL-GLS-60</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://tweak-a-bowl.myshopify.com/products/9004228116715</id>
+    <published>2025-08-28T03:58:01-04:00</published>
+    <updated>2025-08-28T03:58:01-04:00</updated>
+    <link rel="alternate" type="text/html" href="https://tweak-a-bowl.myshopify.com/products/soba"/>
+    <title>Soba</title>
+    <s:type></s:type>
+    <s:vendor>tweak-a-bowl</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0777/9044/5803/files/Soba.png?v=1756373558"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>tweak-a-bowl<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            75.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><span data-contrast="auto" lang="EN-US" class="TextRun SCXW157832021 BCX8"><span class="NormalTextRun SCXW157832021 BCX8">Thin buckwheat noodles with a nutty flavor, traditionally served hot or cold for a light, wholesome meal.</span></span><span class="EOP SCXW157832021 BCX8" data-ccp-props="{}"> </span></p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:variant>
+      <id>https://tweak-a-bowl.myshopify.com/products/9004228116715</id>
+      <title>Default Title</title>
+      <s:price currency="PHP">75.00</s:price>
+      <s:sku>NDL-SBA-75</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://tweak-a-bowl.myshopify.com/products/9004225790187</id>
+    <published>2025-08-28T03:57:30-04:00</published>
+    <updated>2025-08-28T03:57:30-04:00</updated>
+    <link rel="alternate" type="text/html" href="https://tweak-a-bowl.myshopify.com/products/udon"/>
+    <title>Udon</title>
+    <s:type></s:type>
+    <s:vendor>tweak-a-bowl</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/0777/9044/5803/files/Udon.avif?v=1761298668"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>tweak-a-bowl<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            70.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><span data-contrast="auto" lang="EN-US" class="TextRun SCXW256542382 BCX8"><span class="NormalTextRun SCXW256542382 BCX8">Thick and chewy Japanese noodles, perfect for soaking up rich broths and stir-fry sauces.</span></span><span class="EOP SCXW256542382 BCX8" data-ccp-props="{}"> </span></p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:variant>
+      <id>https://tweak-a-bowl.myshopify.com/products/9004225790187</id>
+      <title>Default Title</title>
+      <s:price currency="PHP">70.00</s:price>
+      <s:sku>NDL-UDN-70</s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+</feed>
